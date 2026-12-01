@@ -1,5 +1,5 @@
 # EldenRing-SeamlessCoop-VietHoa-Fixed
-================================================================================
+```text ================================================================================
               ELDEN RING — CO-OP & VIỆT HÓA (MOD PACK ONLY)
 ================================================================================
 [VI] Tinh chỉnh & đóng gói bởi: Ivan_Code (https://github.com/IvanCode-ddt)
@@ -120,6 +120,7 @@ Step 4 — Get Co-op Items In-Game:
 - Do Not Modify: Avoid adding, updating, or altering the translation or mods
   unless you know what you are doing—everything is pre-configured to work
   together seamlessly <3.
+  ```
 
 ================================================================================
              Chúc các Tarnished hành tẩu Lands Between vui vẻ! ⚔️🔥
